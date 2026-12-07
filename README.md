@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/gods-eye-geospatial-mcp -->
-[![MCP Scorecard: 78/100](https://img.shields.io/badge/proofof.ai-78%2F100-5b21b6)](https://proofof.ai/scorecard/gods-eye-geospatial-mcp.html)
 
 # Gods Eye Geospatial MCP
 
@@ -75,8 +74,6 @@ MIT © [CSOAI-ORG](https://github.com/CSOAI-ORG)
 <p align="center">
   <sub>Built with 💜 by <a href="https://meok.ai">MEOK AI Labs</a> · UK Companies House 16939677</sub>
 </p>
-
-
 
 ## Configuration
 
